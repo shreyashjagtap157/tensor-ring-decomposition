@@ -36,6 +36,7 @@ Documentation = "https://github.com/shreyashjagtap157/tensor-ring-decomposition#
 dev = [
     "pytest>=7.0",
     "pytest-cov>=4.0",
+    "pytest-timeout>=2.3",
 ]
 hf = [
     "transformers>=4.30",
